@@ -1,0 +1,7 @@
+{
+  "status": "accepted",
+  "context": "The invoice total was hand-typed.",
+  "decision": "Compute the total from the lines.",
+  "consequences": "Editors can no longer type a mismatched total.",
+  "replacement": ""
+}
